@@ -23,9 +23,10 @@ public class Main {
         boolean running = true;
 
         System.out.println("\nWelcome to the Dungeon!");
+
 // TODO Add Health bar to Command line
 // TODO Add backpack size
-// TODO Add Inventory
+// TODO Add Inventory - Priority
 // TODO Add more items for pick up
 // TODO Make Turn-based
 // TODO Locations
